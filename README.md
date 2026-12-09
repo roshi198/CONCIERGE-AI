@@ -1,5 +1,5 @@
-# Calendar-App
-Calendar App with AI Assistant
+# CONCIERGE AI
+AI Calendar App with Event Automation
 
 Calendar:
 

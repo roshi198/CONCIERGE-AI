@@ -9,3 +9,10 @@ db.sqlite3
 .DS_Store
 
 
+.env
+.env.*
+!.env.example
+*.sqlite3
+__pycache__/
+*.pyc
+.DS_Store
